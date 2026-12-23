@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] | PideYa</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="site-header">
+        <nav class="container" aria-label="Navegación principal">
+            <a class="brand" asp-controller="Menu" asp-action="Index">PideYa</a>
+            <a asp-controller="Menu" asp-action="Index">Menú del estudiante</a>
+            <a asp-controller="MenuAdmin" asp-action="Index">Administrar menú</a>
+        </nav>
+    </header>
+    <main class="container">
+        @RenderBody()
+    </main>
+</body>
+</html>
